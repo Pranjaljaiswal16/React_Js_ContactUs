@@ -1,0 +1,48 @@
+.container {
+  max-width: 1000px;
+  display: flex;
+  margin: 0px auto;
+  margin-top: 40px;
+  align-items: end;
+}
+
+.top_btn {
+  display: flex;
+  gap: 32px;
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form_control {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+  margin: 8px 0px;
+}
+.contact_form form {
+  padding-bottom: 20px;
+}
+
+.form_control label {
+  position: absolute;
+  top: -4px;
+  left: 10px;
+  background-color: white;
+  padding: 0px 10px;
+  font-size: 14px;
+}
+
+.form_control input {
+  height: 40px;
+  border-radius: 4px;
+  padding: 0px 8px;
+  margin: 8px 0px;
+}
+.form_control input:focus {
+  outline: none;
+}
